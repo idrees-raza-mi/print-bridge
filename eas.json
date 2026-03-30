@@ -1,0 +1,14 @@
+{
+    "cli": {
+        "version": ">= 5.0.0"
+    },
+    "build": {
+        "production": {
+            "ios": {
+                "simulator": false,
+                "buildConfiguration": "Release",
+                "enterpriseProvisioning": "adhoc"
+            }
+        }
+    }
+}
